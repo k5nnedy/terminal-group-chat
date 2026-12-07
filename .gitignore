@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Compiled Java
+*.class
+
+# Secrets / local config
+.env
+.env.*
+*.pem
+*.key
